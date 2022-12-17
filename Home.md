@@ -1,0 +1,23 @@
+![Версия](https://img.shields.io/github/v/release/AzureLinker/MTIWTA_FORGE?include_prereleases&label=Version%5BFORGE%5D&style=for-the-badge)![Фордж](https://img.shields.io/badge/Forge-43.1.7-6441A4?style=for-the-badge)
+***
+
+# MTIWTA - Miscellaneous Things I Want to Add
+Welcome to the official MTIWTA mod wiki. 
+***
+### About Mod:
+**MTIWTA** is a small mod for Minecraft, that add some Miscellaneous things, such as new advancements, new blocks, new items, etc. At the moment mod is very small, but author have a big plans for this mod.
+***
+### Features:
+- New decorative blocks.
+- New craft tweaks.
+***
+### Suggestions:
+You can make your suggestion wherever you can!
+***
+### Links:
+- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mtiwta-miscellaneous-things-i-want-to-add)
+- [![Planet Minecraft](https://www.planetminecraft.com/images/layout/themes/modern/planetminecraft_logo.png)](https://www.planetminecraft.com/mod/mtiwta-miscellaneous-things-i-want-to-add/)
+- [Guilded](https://www.guilded.gg/i/pL8qr3Bp)
+***
+### Support:
+You can support author on [![Boosty](https://static.boosty.to/assets/images/logo.Ffjjd.svg)](https://boosty.to/zianu)
