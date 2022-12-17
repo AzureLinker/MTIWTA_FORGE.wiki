@@ -6,6 +6,12 @@ Welcome to the official MTIWTA mod wiki.
 ***
 ### About Mod:
 **MTIWTA** is a small mod for Minecraft, that add some Miscellaneous things, such as new advancements, new blocks, new items, etc. At the moment mod is very small, but author have a big plans for this mod.
+
+| Language | Support |
+| --- | --- |
+| English | 0.0.2 |
+| Русский | 0.0.1 |
+| Українська | 0.0.1 |
 ***
 ### Features:
 - New decorative blocks.
