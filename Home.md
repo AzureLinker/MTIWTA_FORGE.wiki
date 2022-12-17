@@ -21,9 +21,12 @@ Welcome to the official MTIWTA mod wiki.
 You can make your suggestion wherever you can!
 ***
 ### Links:
-- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mtiwta-miscellaneous-things-i-want-to-add)
-- [![Planet Minecraft](https://www.planetminecraft.com/images/layout/themes/modern/planetminecraft_logo.png)](https://www.planetminecraft.com/mod/mtiwta-miscellaneous-things-i-want-to-add/)
-- [Guilded](https://www.guilded.gg/i/pL8qr3Bp)
+| Link | Type |
+| :---: | --- |
+| [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mtiwta-miscellaneous-things-i-want-to-add) | Mod Download |
+| [![Planet Minecraft](https://www.planetminecraft.com/images/layout/themes/modern/planetminecraft_logo.png)](https://www.planetminecraft.com/mod/mtiwta-miscellaneous-things-i-want-to-add/) | Mod Download, Social |
+| [Guilded (ENG)](https://www.guilded.gg/i/pL8qr3Bp) | Mod News, Social |
+| [Discord (RUS)](https://discord.gg/dzbN9ENgYY) | Mod News, Social |
 ***
 ### Support:
 You can support author on [![Boosty](https://static.boosty.to/assets/images/logo.Ffjjd.svg)](https://boosty.to/zianu)
