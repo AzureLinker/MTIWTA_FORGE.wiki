@@ -10,8 +10,8 @@ Welcome to the official MTIWTA mod wiki.
 | Language | Support |
 | --- | --- |
 | English | 0.0.2 |
-| Русский | 0.0.1 |
-| Українська | 0.0.1 |
+| Русский | 0.0.2 |
+| Українська | 0.0.2 |
 ***
 ### Features:
 - New decorative blocks.
@@ -27,6 +27,17 @@ You can make your suggestion wherever you can!
 | [![Planet Minecraft](https://www.planetminecraft.com/images/layout/themes/modern/planetminecraft_logo.png)](https://www.planetminecraft.com/mod/mtiwta-miscellaneous-things-i-want-to-add/) | Mod Download, Social |
 | [Guilded (ENG)](https://www.guilded.gg/i/pL8qr3Bp) | Mod News, Social |
 | [Discord (RUS)](https://discord.gg/dzbN9ENgYY) | Mod News, Social |
+***
+### Credits:
+| Person | Help |
+| --- | --- |
+| [Vanilla Tweaks](https://vanillatweaks.net/) | Some Textures |
+| [u/SmallBlueSlime(Reddit)](https://www.reddit.com/r/Minecraft/comments/sb8kme/since_mojang_still_doesnt_add_more_ladders_in_the/) | Some Textures |
+| [Kaupenjoe](https://www.youtube.com/c/tkaupenjoe) | Tutorials |
+| Arsi | Testing |
+| Qyina | Ukrainian Translation |
+| Fitzgerald | Ukrainian Translation |
+
 ***
 ### Support:
 You can support author on [![Boosty](https://static.boosty.to/assets/images/logo.Ffjjd.svg)](https://boosty.to/zianu)
