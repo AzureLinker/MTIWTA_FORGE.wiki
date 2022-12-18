@@ -1,11 +1,8 @@
-## 0.0.1:
-### Blocks
-All new blocks can be crafted by stonecutting, and with usual crafting templates.
+# Stone:
+### Vanilla Stones
+All new Tuff, Calcite, Diorite, Andesite, Granite blocks can be crafted by stonecutting, and with usual crafting templates.
 ***
-### Craft Tweaks:
-Clay Block can be uncrafted to clay balls.
-***
-## 0.0.2:
+# Wood :
 ### Ladders:
 | Ladder | Recipe | Tool For Drop |
 | ---- | ---- | ---- |
@@ -19,3 +16,6 @@ Clay Block can be uncrafted to clay balls.
 | Warped | ![warpedLadder](https://user-images.githubusercontent.com/64902192/208232533-5ef8a079-426f-45aa-9ff8-51cfe053abb0.png) | No |
 | Iron | ![ironLadder](https://user-images.githubusercontent.com/64902192/208232555-266b1e9b-0f67-41a5-8941-c6ed2522bd6b.png) | Pickaxe |
 | Chain | ![chainLadder](https://user-images.githubusercontent.com/64902192/208232580-a4aba783-c2d6-40c7-adea-e3b53979e56b.png) | Pickaxe |
+***
+# Craft Tweaks:
+- Clay Block can be uncrafted to clay balls.
