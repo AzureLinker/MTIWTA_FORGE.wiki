@@ -23,10 +23,10 @@ You can make your suggestion wherever you can!
 ### Links:
 | Link | Type |
 | :---: | --- |
-| [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mtiwta-miscellaneous-things-i-want-to-add) | Mod Download |
+| [<img src="https://static-00.iconduck.com/assets.00/curseforge-icon-512x275-o0lluzg3.png" height="72">](https://www.curseforge.com/minecraft/mc-mods/mtiwta-miscellaneous-things-i-want-to-add) | Mod Download |
 | [![Planet Minecraft](https://www.planetminecraft.com/images/layout/themes/modern/planetminecraft_logo.png)](https://www.planetminecraft.com/mod/mtiwta-miscellaneous-things-i-want-to-add/) | Mod Download, Social |
-| [Guilded (ENG)](https://www.guilded.gg/i/pL8qr3Bp) | Mod News, Social |
-| [Discord (RUS)](https://discord.gg/dzbN9ENgYY) | Mod News, Social |
+| [<img src="https://avatars.githubusercontent.com/u/39399893?s=280&v=4" height="72">](https://www.guilded.gg/i/pL8qr3Bp) | Mod News, Social |
+| [<img src="https://assets-global.website-files.com/6257adef93867e50d84d30e2/636e0a6a49cf127bf92de1e2_icon_clyde_blurple_RGB.png" height="72">](https://discord.gg/dzbN9ENgYY) | Mod News, Social |
 ***
 ### Credits:
 | Person | Help |
@@ -40,4 +40,4 @@ You can make your suggestion wherever you can!
 
 ***
 ### Support:
-You can support author on [![Boosty](https://static.boosty.to/assets/images/logo.Ffjjd.svg)](https://boosty.to/zianu)
+You can support author on [<img src="https://static.boosty.to/assets/images/logo.Ffjjd.svg" height="18">](https://boosty.to/zianu)
