@@ -9,13 +9,14 @@ Welcome to the official MTIWTA mod wiki.
 
 | Language | Support |
 | --- | --- |
-| English | 0.0.2 |
+| English | 0.0.3a |
 | Русский | 0.0.2 |
 | Українська | 0.0.2 |
 ***
 ### Features:
 - New decorative blocks.
 - New craft tweaks.
+- New tools.
 ***
 ### Suggestions:
 You can make your suggestion wherever you can!
