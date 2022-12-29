@@ -17,5 +17,22 @@ All new Tuff, Calcite, Diorite, Andesite, Granite blocks can be crafted by stone
 | Iron | ![ironLadder](https://user-images.githubusercontent.com/64902192/208232555-266b1e9b-0f67-41a5-8941-c6ed2522bd6b.png) | Pickaxe |
 | Chain | ![chainLadder](https://user-images.githubusercontent.com/64902192/208232580-a4aba783-c2d6-40c7-adea-e3b53979e56b.png) | Pickaxe |
 ***
+# Copper:
+### Tools:
+| Tool | Recipe | Durability | Attack | Mining Level | Speed |
+| --- | --- | --- | --- | --- | --- |
+| Copper Sword | Usual Template | 250 | 5 |  | 1.6 |
+| Copper Shovel | Usual Template | 250 | 2.5 |  | 1 |
+| Copper Pickaxe | Usual Template | 250 | 2 | Stone  | 1.2 |
+| Copper Axe | Usual Template | 250 | 8 |  | 0.8 |
+| Copper Hoe | Usual Template | 250 | 1 |  | 2 |
+***
+# Diamond:
+### Tools:
+| Tool | Recipe| Durability | Attack | Mining Level | Speed |
+| --- | --- | --- | --- | --- | --- |
+| Diamond Shears | ![diamond_shears](https://user-images.githubusercontent.com/64902192/209930319-05a0fb67-0475-4876-ac19-c8d89e9a3372.png) | 1549 |
+***
 # Craft Tweaks:
+- Wool can be uncreafted to strings with diamond shears.
 - Clay Block can be uncrafted to clay balls.
