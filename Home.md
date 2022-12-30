@@ -28,6 +28,7 @@ You can make your suggestion wherever you can!
 | [![Planet Minecraft](https://www.planetminecraft.com/images/layout/themes/modern/planetminecraft_logo.png)](https://www.planetminecraft.com/mod/mtiwta-miscellaneous-things-i-want-to-add/) | Mod Download, Social | ENG |
 | [<img src="https://avatars.githubusercontent.com/u/39399893?s=280&v=4" height="72">](https://www.guilded.gg/i/pL8qr3Bp) | Mod News, Social | ENG |
 | [<img src="https://assets-global.website-files.com/6257adef93867e50d84d30e2/636e0a6a49cf127bf92de1e2_icon_clyde_blurple_RGB.png" height="72">](https://discord.gg/dzbN9ENgYY) | Mod News, Social | RUS |
+| [<img src="https://minecraft-inside.ru/images/logo_w150.png" height="72">](https://minecraft-inside.ru/mods/162932-miscellaneous-things-i-want-to-add.html) | Mod Download, Social | RUS |
 ***
 ### Credits:
 | Person | Help |
