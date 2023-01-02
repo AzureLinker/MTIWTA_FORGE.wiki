@@ -27,6 +27,13 @@ All new Tuff, Calcite, Diorite, Andesite, Granite blocks can be crafted by stone
 | Copper Axe | Usual Template | 250 | 8 |  | 0.8 |
 | Copper Hoe | Usual Template | 250 | 1 |  | 2 |
 ***
+# Iron:
+### Tools:
+| Tool | Recipe | Durability | Attack | Mining Level | Speed |
+| --- | --- | --- | --- | --- | --- |
+| Iron Knife | ![iron_knife](https://user-images.githubusercontent.com/64902192/210266454-5dfcb91e-a534-46ab-a4c4-d93c97cb56d7.png) | 250 |  |  |  |
+
+***
 # Diamond:
 ### Tools:
 | Tool | Recipe| Durability | Attack | Mining Level | Speed |
